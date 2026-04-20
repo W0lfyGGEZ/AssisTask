@@ -1,0 +1,185 @@
+{
+  "theme": "dark",
+  "archetype": "Swiss & High-Contrast mixed with Performance Pro",
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Cabinet Grotesk",
+        "weights": ["600", "800"],
+        "usage": "H1-H4, large stats"
+      },
+      "body": {
+        "family": "General Sans",
+        "weights": ["400", "500"],
+        "usage": "Paragraphs, lists, standard UI text"
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "weights": ["400"],
+        "usage": "Deadlines, course codes, timestamps, tags"
+      }
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl tracking-tighter font-extrabold",
+      "h2": "text-2xl sm:text-3xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-bold",
+      "body": "text-base leading-relaxed text-zinc-300",
+      "small": "text-sm text-zinc-400",
+      "overline": "text-xs tracking-[0.2em] uppercase font-mono text-zinc-500"
+    }
+  },
+  "colors": {
+    "background": {
+      "main": "#0A0A0A",
+      "surface": "#121212",
+      "surface_elevated": "#1A1A1A"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A",
+      "inverse": "#000000"
+    },
+    "brand": {
+      "primary": "#C0FF00",
+      "primary_hover": "#A8E600",
+      "secondary": "#27272A"
+    },
+    "status": {
+      "success": "#C0FF00",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    },
+    "borders": {
+      "default": "rgba(255, 255, 255, 0.05)",
+      "focus": "#C0FF00"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Control Room Grid - high density, clear boundaries.",
+    "dashboard_grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "padding": {
+      "container": "p-6 md:p-8",
+      "card": "p-6",
+      "pill": "px-3 py-1"
+    },
+    "radii": {
+      "card": "rounded-xl",
+      "button": "rounded-md",
+      "pill": "rounded-full"
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "Flat background bg-[#121212], 1px subtle border border-white/5, no shadow by default.",
+      "hover": "Slight lift (-translate-y-1), border brightens to border-white/20, subtle shadow-lg."
+    },
+    "buttons": {
+      "primary": "bg-[#C0FF00] text-black font-semibold hover:bg-[#A8E600] transition-colors rounded-md px-4 py-2",
+      "secondary": "bg-zinc-900 text-white border border-white/10 hover:bg-zinc-800 transition-colors rounded-md px-4 py-2",
+      "ghost": "text-zinc-400 hover:text-white hover:bg-white/5 transition-colors rounded-md px-4 py-2"
+    },
+    "sidebar": {
+      "style": "Fixed left, w-64, bg-[#0A0A0A] border-r border-white/5, text-zinc-400. Active links text-white with a left border or subtle #C0FF00 indicator."
+    },
+    "inputs": {
+      "style": "bg-[#121212] border border-white/10 rounded-md text-white focus:border-[#C0FF00] focus:ring-1 focus:ring-[#C0FF00] transition-all"
+    },
+    "calendar": {
+      "style": "Dense grid, border-collapse. Today highlighted with #C0FF00 text. Events as solid colored pills with mono-font times."
+    },
+    "pdf_reader_panel": {
+      "style": "Dark mode optimized canvas, #1A1A1A background around the document, sticky top controls."
+    },
+    "ai_suggestions": {
+      "style": "Distinct visual treatment. Use a subtle gradient border or a glassmorphism card (bg-black/60 backdrop-blur-xl border-white/10) to separate it from standard data. Add a small 'AI' badge in #C0FF00."
+    }
+  },
+  "screens": {
+    "login_landing": {
+      "layout": "Split screen or centered floating card over a dark architectural background.",
+      "features": [
+        "Hero text using Cabinet Grotesk",
+        "Google OAuth Button (white/black contrast)",
+        "Background image with subtle geometric architecture"
+      ]
+    },
+    "dashboard": {
+      "layout": "Bento Grid (Control Room Mode). Sidebar navigation.",
+      "widgets": [
+        "Stats row (Pending Tasks, Upcoming Deadlines)",
+        "Today's Summary (col-span-2)",
+        "Upcoming Deadlines List (col-span-1 row-span-2)",
+        "AI Quick Suggestions (col-span-1)"
+      ]
+    },
+    "classes_view": {
+      "layout": "Grid of class cards (grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6).",
+      "card_content": [
+        "Course Code (mono font)",
+        "Course Name (H3)",
+        "Progress/Pending tasks count"
+      ]
+    },
+    "tasks_view": {
+      "layout": "List view with filters (All, Pending, Completed). Table or dense list rows.",
+      "row_content": [
+        "Task Name",
+        "Course",
+        "Deadline (mono font)",
+        "Status Badge",
+        "AI Suggestion Quick Link"
+      ]
+    },
+    "calendar_view": {
+      "layout": "Full screen calendar grid.",
+      "features": [
+        "Month/Week view toggle",
+        "Color-coded dots/pills for deadlines"
+      ]
+    },
+    "task_detail_view": {
+      "layout": "Two-column layout (Split pane).",
+      "left_pane": "PDF/Material Reader (70% width).",
+      "right_pane": "AI Suggestions & Checklist (30% width). Sticky side panel."
+    }
+  },
+  "media": {
+    "images": {
+      "login_bg": {
+        "url": "https://images.unsplash.com/photo-1650104243359-479094498a71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwyfHxkYXJrJTIwbW9kZXJuJTIwZ2VvbWV0cmljJTIwYXJjaGl0ZWN0dXJlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzY3MTIxNzV8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Dark modern geometric architecture background, ideal for the login page hero section.",
+        "category": "background"
+      },
+      "dashboard_empty_state": {
+        "url": "https://images.unsplash.com/photo-1735948055457-8d816fb80a87?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwyfHxkYXJrJTIwZGVzayUyMGFjY2Vzc29yaWVzJTIwbWluaW1hbGlzdGljfGVufDB8fHx8MTc3NjcxMjE3NXww&ixlib=rb-4.1.0&q=85",
+        "description": "Minimalist dark desk accessories, perfect for an empty state illustration in the dashboard or task list.",
+        "category": "empty_state"
+      }
+    },
+    "icons": {
+      "library": "@phosphor-icons/react",
+      "style": "Duotone or Regular weight. Consistent sizing (20px or 24px)."
+    }
+  },
+  "micro_interactions": {
+    "hover_states": "All interactive elements must explicitly change state. Cards lift -translate-y-1, borders change from border-white/5 to border-white/20.",
+    "animations": "Use Framer Motion for list stagger effects on dashboard load, and modal popups. Keep it under 0.3s for a snappy feel.",
+    "focus_states": "focus:outline-none focus:ring-2 focus:ring-[#C0FF00] focus:ring-offset-2 focus:ring-offset-[#0A0A0A]"
+  },
+  "accessibility": {
+    "contrast": "Ensure text-zinc-400 passes contrast against #121212. Use text-white for primary data.",
+    "testing": "All interactive elements MUST have data-testid attributes."
+  },
+  "instructions_to_main_agent": [
+    "Import Cabinet Grotesk and General Sans from Fontshare CDN or install via @fontsource.",
+    "Import JetBrains Mono via Google Fonts or @fontsource.",
+    "Install @phosphor-icons/react via yarn.",
+    "Configure Tailwind for dark mode with #0A0A0A as the base background.",
+    "Build the dashboard using the Bento Grid layout structure (md:grid-cols-3 lg:grid-cols-4).",
+    "Integrate Shadcn components but override generic styles to achieve the flat, 1px border aesthetic with #C0FF00 highlights.",
+    "Use Framer Motion to add subtle entry animations.",
+    "Ensure all buttons, inputs, links, and actionable cards have explicit hover and focus states, and include data-testid attributes."
+  ]
+}
