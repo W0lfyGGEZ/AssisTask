@@ -47,6 +47,7 @@ def build_flow(state: Optional[str] = None) -> Flow:
         _client_config(),
         scopes=SCOPES,
         state=state,
+        autogenerate_code_verifier=False,
     )
     flow.redirect_uri = get_redirect_uri()
     return flow
